@@ -13,6 +13,10 @@
 [![Website](https://img.shields.io/badge/Website-tanveerk.dev-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tanveerk.dev)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanveerk.eee@gmail.com)
 
+<br />
+
+![Profile views](https://komarev.com/ghpvc/?username=KMTanVeer&label=Profile%20views&color=0ea5e9&style=flat-square)
+
 </div>
 
 <br />
@@ -59,7 +63,21 @@ B.Sc. in **Electrical and Electronic Engineering**, Daffodil International Unive
 
 <div align="center">
 
-![Connect](https://img.shields.io/badge/-LET'S_CONNECT-6366f1?style=flat-square)
+![GitHub Activity](https://img.shields.io/badge/-GITHUB_ACTIVITY-6366f1?style=flat-square)
+
+<br /><br />
+
+<a href="https://github.com/KMTanVeer">
+<img src="https://streak-stats.demolab.com?user=KMTanVeer&hide_border=true&theme=transparent&ring=0ea5e9&fire=6366f1&currStreakLabel=0ea5e9&currStreakNum=ffffff&sideNums=ffffff&sideLabels=94a3b8&dates=64748b" alt="GitHub streak" />
+</a>
+
+</div>
+
+<br />
+
+<div align="center">
+
+![Connect](https://img.shields.io/badge/-LET'S_CONNECT-0ea5e9?style=flat-square)
 
 <br /><br />
 
