@@ -13,10 +13,6 @@
 [![Website](https://img.shields.io/badge/Website-tanveerk.dev-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tanveerk.dev)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanveerk.eee@gmail.com)
 
-<br />
-
-![Profile views](https://komarev.com/ghpvc/?username=KMTanVeer&label=Profile%20views&color=0ea5e9&style=flat-square)
-
 </div>
 
 <br />
@@ -52,3 +48,27 @@ B.Sc. in **Electrical and Electronic Engineering**, Daffodil International Unive
 ![Tech Stack](https://img.shields.io/badge/-TECH_STACK-0ea5e9?style=flat-square)
 
 <br /><br />
+
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,nextjs,nodejs,tailwind,vite,git,github,linux,vercel&perline=7" alt="Tech stack icons" />
+</a>
+
+</div>
+
+<br />
+
+<div align="center">
+
+![Connect](https://img.shields.io/badge/-LET'S_CONNECT-6366f1?style=flat-square)
+
+<br /><br />
+
+Open to conversations about technology, infrastructure and networking.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kawsartanveer)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/itzzVeer)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tanveerk.eee@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0ea5e9&height=100&section=footer" alt="Footer wave" />
+
+</div>
