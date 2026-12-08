@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**KMTanVeer/KMTanVeer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Tanveer%20Khan&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Electrical%20and%20Electronic%20Engineer&descSize=18&descAlignY=62" alt="Header banner" />
 
-Here are some ideas to get you started:
+<a href="https://github.com/KMTanVeer">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+technology+that+solves+real+problems;Interested+in+infrastructure+and+networking;Always+learning%2C+building%2C+and+connecting" alt="Animated introduction" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br /><br />
+
+[![GitHub](https://img.shields.io/badge/GitHub-KMTanVeer-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KMTanVeer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kawsartanveer)
+[![Website](https://img.shields.io/badge/Website-tanveerk.dev-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tanveerk.dev)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanveerk.eee@gmail.com)
+
+<br />
+
+![Profile views](https://komarev.com/ghpvc/?username=KMTanVeer&label=Profile%20views&color=0ea5e9&style=flat-square)
+
+</div>
+
+<br />
+
+<div align="center">
+
+![About](https://img.shields.io/badge/-ABOUT-0ea5e9?style=flat-square)
+
+</div>
+
+B.Sc. in **Electrical and Electronic Engineering**, Daffodil International University. Based in Bangladesh, working at the meeting point of engineering, IT infrastructure and practical software.
+
+<br />
+
+<div align="center">
+
+![Focus](https://img.shields.io/badge/-FOCUS-6366f1?style=flat-square)
+
+<br />
+
+![IT Infrastructure](https://img.shields.io/badge/IT_Infrastructure-0ea5e9?style=flat-square)
+![Computer Networking](https://img.shields.io/badge/Computer_Networking-6366f1?style=flat-square)
+![Enterprise Hardware](https://img.shields.io/badge/Enterprise_Hardware-0ea5e9?style=flat-square)
+![Telecommunications](https://img.shields.io/badge/Telecommunications-6366f1?style=flat-square)
+![Web Development](https://img.shields.io/badge/Web_Development-0ea5e9?style=flat-square)
+
+</div>
+
+<br />
+
+<div align="center">
+
+![Tech Stack](https://img.shields.io/badge/-TECH_STACK-0ea5e9?style=flat-square)
+
+<br /><br />
